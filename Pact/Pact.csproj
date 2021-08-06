@@ -16,7 +16,9 @@
 	  <PackageReference Include="Microsoft.AspNetCore" Version="2.2.0" />
 	  <PackageReference Include="Microsoft.AspNetCore.Mvc" Version="2.2.0" />
     <PackageReference Include="Microsoft.NET.Test.Sdk" Version="16.7.1" />
-    <PackageReference Include="PactNet.Windows" Version="3.0.0" />
+    <PackageReference Include="PactNet.Linux.x64" Version="2.6.1" Condition="$([MSBuild]::IsOsPlatform('Linux'))" />
+	  <PackageReference Include="PactNet.OSX" Version="2.6.1" Condition="$([MSBuild]::IsOsPlatform('OSX'))" />
+  	<PackageReference Include="PactNet.Windows" Version="2.6.1" Condition="$([MSBuild]::IsOsPlatform('Windows'))" />
     <PackageReference Include="xunit" Version="2.4.1" />
     <PackageReference Include="xunit.runner.visualstudio" Version="2.4.3">
       <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
