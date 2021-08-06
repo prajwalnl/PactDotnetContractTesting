@@ -1,0 +1,21 @@
+
+stages:
+    - ConsumerPactTest
+    - ProviderPactTest
+Pact-Consumer:
+  stage: ConsumerPactTest
+  image: mcr.microsoft.com/dotnet/core/sdk:3.1
+  script:
+    - cd Pact
+    - dotnet restore
+    - dotnet build
+    - dotnet test --filter DisplayName~ConsumerPactTest
+     
+Pact-Provider:
+  stage: ProviderPactTest
+  image: mcr.microsoft.com/dotnet/core/sdk:3.1
+  script:
+    - cd Pact
+    - dotnet restore
+    - dotnet build    
+    - dotnet test --filter DisplayName~ProviderPactTest
