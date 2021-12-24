@@ -9,14 +9,16 @@ Consumer:
   script:
     - cd Pact
     - dotnet test --filter DisplayName~ConsumerPactTest
+    - cd pacts
+    - ls
   cache:
     key: pactfile
     paths:
       - Pact/pacts
-  #artifacts:
-    #when: always
-    #paths:
-      #- Pact/pacts/user-service.json
+  artifacts:
+    when: always
+    paths:
+      - Pact/pacts/user-service.json
 
      
 Provider:
