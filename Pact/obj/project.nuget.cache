@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "pHcbVj3Lx2BFefqVGMOa+mRJj/guveQxGqkllL0TcdVaZwKnvAdhiS+OUeYE6zRdjHetXD9eMUpyum4UC9vr5A==",
+  "dgSpecHash": "zRnvYSCAj0b5u6X/iIO1SIk+QdFN9+1jJNV9AhvtMFb+w5k7JRQGAW6bK1H7eSbGCeH1DWLOsOBGCwoNRtkATw==",
   "success": true,
-  "projectFilePath": "C:\\Users\\prajwal.lokesh\\Documents\\Project\\Samples\\Pact\\Pact\\Pact.csproj",
+  "projectFilePath": "C:\\zzProject\\ContractMyDotNet\\pactcontracttesting\\Pact\\Pact.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\prajwal.lokesh\\.nuget\\packages\\coverlet.collector\\1.3.0\\coverlet.collector.1.3.0.nupkg.sha512",
     "C:\\Users\\prajwal.lokesh\\.nuget\\packages\\microsoft.aspnetcore\\2.2.0\\microsoft.aspnetcore.2.2.0.nupkg.sha512",
@@ -109,8 +109,8 @@
     "C:\\Users\\prajwal.lokesh\\.nuget\\packages\\newtonsoft.json\\11.0.2\\newtonsoft.json.11.0.2.nupkg.sha512",
     "C:\\Users\\prajwal.lokesh\\.nuget\\packages\\newtonsoft.json.bson\\1.0.1\\newtonsoft.json.bson.1.0.1.nupkg.sha512",
     "C:\\Users\\prajwal.lokesh\\.nuget\\packages\\nuget.frameworks\\5.0.0\\nuget.frameworks.5.0.0.nupkg.sha512",
-    "C:\\Users\\prajwal.lokesh\\.nuget\\packages\\pactnet\\3.0.0\\pactnet.3.0.0.nupkg.sha512",
-    "C:\\Users\\prajwal.lokesh\\.nuget\\packages\\pactnet.windows\\3.0.0\\pactnet.windows.3.0.0.nupkg.sha512",
+    "C:\\Users\\prajwal.lokesh\\.nuget\\packages\\pactnet\\2.6.1\\pactnet.2.6.1.nupkg.sha512",
+    "C:\\Users\\prajwal.lokesh\\.nuget\\packages\\pactnet.windows\\2.6.1\\pactnet.windows.2.6.1.nupkg.sha512",
     "C:\\Users\\prajwal.lokesh\\.nuget\\packages\\runtime.debian.8-x64.runtime.native.system.security.cryptography.openssl\\4.3.0\\runtime.debian.8-x64.runtime.native.system.security.cryptography.openssl.4.3.0.nupkg.sha512",
     "C:\\Users\\prajwal.lokesh\\.nuget\\packages\\runtime.fedora.23-x64.runtime.native.system.security.cryptography.openssl\\4.3.0\\runtime.fedora.23-x64.runtime.native.system.security.cryptography.openssl.4.3.0.nupkg.sha512",
     "C:\\Users\\prajwal.lokesh\\.nuget\\packages\\runtime.fedora.24-x64.runtime.native.system.security.cryptography.openssl\\4.3.0\\runtime.fedora.24-x64.runtime.native.system.security.cryptography.openssl.4.3.0.nupkg.sha512",
@@ -213,7 +213,10 @@
     "C:\\Users\\prajwal.lokesh\\.nuget\\packages\\xunit.core\\2.4.1\\xunit.core.2.4.1.nupkg.sha512",
     "C:\\Users\\prajwal.lokesh\\.nuget\\packages\\xunit.extensibility.core\\2.4.1\\xunit.extensibility.core.2.4.1.nupkg.sha512",
     "C:\\Users\\prajwal.lokesh\\.nuget\\packages\\xunit.extensibility.execution\\2.4.1\\xunit.extensibility.execution.2.4.1.nupkg.sha512",
-    "C:\\Users\\prajwal.lokesh\\.nuget\\packages\\xunit.runner.visualstudio\\2.4.3\\xunit.runner.visualstudio.2.4.3.nupkg.sha512"
+    "C:\\Users\\prajwal.lokesh\\.nuget\\packages\\xunit.runner.visualstudio\\2.4.3\\xunit.runner.visualstudio.2.4.3.nupkg.sha512",
+    "C:\\Users\\prajwal.lokesh\\.nuget\\packages\\microsoft.netcore.app.ref\\3.1.0\\microsoft.netcore.app.ref.3.1.0.nupkg.sha512",
+    "C:\\Users\\prajwal.lokesh\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\3.1.0\\microsoft.windowsdesktop.app.ref.3.1.0.nupkg.sha512",
+    "C:\\Users\\prajwal.lokesh\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\3.1.10\\microsoft.aspnetcore.app.ref.3.1.10.nupkg.sha512"
   ],
   "logs": []
 }

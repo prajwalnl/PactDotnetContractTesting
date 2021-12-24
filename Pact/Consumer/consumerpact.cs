@@ -1,8 +1,6 @@
 ﻿using PactNet;
 using PactNet.Mocks.MockHttpService;
 using System;
-using System.Collections.Generic;
-using System.Text;
 
 namespace Pact.Consumer
 {
@@ -18,12 +16,12 @@ namespace Pact.Consumer
             var pactConfig = new PactConfig
             {
                 SpecificationVersion = "2.0.0",
-                PactDir = @"..\..\..\pacttest",
+                PactDir = @"..\..\..\pacts",
                 LogDir = @"..\..\..\pact_logs"
             };
             PactBuilder = new PactBuilder(pactConfig);
 
-            PactBuilder.ServiceConsumer("Dev").HasPactWith("UA");
+            PactBuilder.ServiceConsumer("User").HasPactWith("Service");
 
             MockProviderService = PactBuilder.MockService(MockServerPort);
         }

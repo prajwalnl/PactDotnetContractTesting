@@ -1,5 +1,4 @@
-﻿
-using Xunit.Abstractions;
+﻿using Xunit.Abstractions;
 using PactNet.Infrastructure.Outputters;
 
 namespace Pact.Outputter

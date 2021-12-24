@@ -11,7 +11,7 @@ namespace Pact.Test.Middleware
 {
     class ProviderStateMiddleware
     {
-        private const string ConsumerName = "NASM";
+        private const string ConsumerName = "User";
         private readonly RequestDelegate _next;
         private readonly IDictionary<string, Action> _providerStates;
         private int i = 0;
@@ -54,8 +54,7 @@ namespace Pact.Test.Middleware
         {
             context.Response.StatusCode = (int)HttpStatusCode.OK;
             string jsonRequestBody = String.Empty;
-            //StreamReader reader = new StreamReader(@"/builds/cadp/nasm-ct-ua/NASM-CRM-UA/pacts/nasm-crm-ua.json", Encoding.UTF8);
-            StreamReader reader = new StreamReader(@"../../../pacttest/dev-ua.json", Encoding.UTF8);
+            StreamReader reader = new StreamReader(@"../../../pacts/user-service.json", Encoding.UTF8);
             jsonRequestBody = reader.ReadToEnd();
 
             contractFile = JValue.Parse(jsonRequestBody.ToString());

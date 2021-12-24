@@ -1735,7 +1735,7 @@
           "lib/netstandard2.0/NuGet.Frameworks.dll": {}
         }
       },
-      "PactNet/3.0.0": {
+      "PactNet/2.6.1": {
         "type": "package",
         "dependencies": {
           "Newtonsoft.Json": "10.0.3",
@@ -1751,10 +1751,10 @@
           "lib/netstandard1.5/PactNet.dll": {}
         }
       },
-      "PactNet.Windows/3.0.0": {
+      "PactNet.Windows/2.6.1": {
         "type": "package",
         "dependencies": {
-          "PactNet": "3.0.0"
+          "PactNet": "2.6.1"
         },
         "build": {
           "build/PactNet.Windows.targets": {}
@@ -5153,10 +5153,10 @@
         "nuget.frameworks.nuspec"
       ]
     },
-    "PactNet/3.0.0": {
-      "sha512": "/bXXehph6I8YbdYgGhtNgTRqW26ONj4N118H2gfCcfMIYqA24xKlTbEOxLLEUmlEar8HfbHa2l8PkLVX9M4UkQ==",
+    "PactNet/2.6.1": {
+      "sha512": "pFTwGvcqLQD9/G1fVCcgPsdom7/DbnS96oBT7FEj9NBiUgcHmg6mGA2+KZGWY0tIGPMEnoFpOwMl7NvJpG0duw==",
       "type": "package",
-      "path": "pactnet/3.0.0",
+      "path": "pactnet/2.6.1",
       "files": [
         ".nupkg.metadata",
         ".signature.p7s",
@@ -5166,21 +5166,21 @@
         "lib/netstandard1.5/PactNet.dll",
         "lib/netstandard1.5/PactNet.pdb",
         "lib/netstandard1.5/PactNet.xml",
-        "pactnet.3.0.0.nupkg.sha512",
+        "pactnet.2.6.1.nupkg.sha512",
         "pactnet.nuspec",
         "readme.txt"
       ]
     },
-    "PactNet.Windows/3.0.0": {
-      "sha512": "Ct44c/VMbTeIpML7PNg5DBI7zhkw5pIAHYJHv1KdqAbiMIme3UpZh0HJZKTo50vG5l5Acw9e5H5xpn3CBOIQzw==",
+    "PactNet.Windows/2.6.1": {
+      "sha512": "HfLeiVF0MF//ZtS1pKgCf55wgY7a8mOIEdyJq9Ut7ivjBhp+Stff85bnQ47Bj33RDYJn3Zzhph3mLBP3M+Hv2g==",
       "type": "package",
-      "path": "pactnet.windows/3.0.0",
+      "path": "pactnet.windows/2.6.1",
       "hasTools": true,
       "files": [
         ".nupkg.metadata",
         ".signature.p7s",
         "build/PactNet.Windows.targets",
-        "pactnet.windows.3.0.0.nupkg.sha512",
+        "pactnet.windows.2.6.1.nupkg.sha512",
         "pactnet.windows.nuspec",
         "tools/pact-win32/README.md",
         "tools/pact-win32/bin/pact-broker.bat",
@@ -11771,31 +11771,26 @@
       "Microsoft.AspNetCore >= 2.2.0",
       "Microsoft.AspNetCore.Mvc >= 2.2.0",
       "Microsoft.NET.Test.Sdk >= 16.7.1",
-      "PactNet.Windows >= 3.0.0",
+      "PactNet.Windows >= 2.6.1",
       "coverlet.collector >= 1.3.0",
       "xunit >= 2.4.1",
       "xunit.runner.visualstudio >= 2.4.3"
     ]
   },
   "packageFolders": {
-    "C:\\Users\\prajwal.lokesh\\.nuget\\packages\\": {},
-    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
+    "C:\\Users\\prajwal.lokesh\\.nuget\\packages\\": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\prajwal.lokesh\\Documents\\Project\\Samples\\Pact\\Pact\\Pact.csproj",
+      "projectUniqueName": "C:\\zzProject\\ContractMyDotNet\\pactcontracttesting\\Pact\\Pact.csproj",
       "projectName": "Pact",
-      "projectPath": "C:\\Users\\prajwal.lokesh\\Documents\\Project\\Samples\\Pact\\Pact\\Pact.csproj",
+      "projectPath": "C:\\zzProject\\ContractMyDotNet\\pactcontracttesting\\Pact\\Pact.csproj",
       "packagesPath": "C:\\Users\\prajwal.lokesh\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\prajwal.lokesh\\Documents\\Project\\Samples\\Pact\\Pact\\obj\\",
+      "outputPath": "C:\\zzProject\\ContractMyDotNet\\pactcontracttesting\\Pact\\obj\\",
       "projectStyle": "PackageReference",
-      "fallbackFolders": [
-        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
-      ],
       "configFilePaths": [
         "C:\\Users\\prajwal.lokesh\\AppData\\Roaming\\NuGet\\NuGet.Config",
-        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
       "originalTargetFrameworks": [
@@ -11835,7 +11830,7 @@
           },
           "PactNet.Windows": {
             "target": "Package",
-            "version": "[3.0.0, )"
+            "version": "[2.6.1, )"
           },
           "coverlet.collector": {
             "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
@@ -11864,12 +11859,26 @@
         ],
         "assetTargetFallback": true,
         "warn": true,
+        "downloadDependencies": [
+          {
+            "name": "Microsoft.AspNetCore.App.Ref",
+            "version": "[3.1.10, 3.1.10]"
+          },
+          {
+            "name": "Microsoft.NETCore.App.Ref",
+            "version": "[3.1.0, 3.1.0]"
+          },
+          {
+            "name": "Microsoft.WindowsDesktop.App.Ref",
+            "version": "[3.1.0, 3.1.0]"
+          }
+        ],
         "frameworkReferences": {
           "Microsoft.NETCore.App": {
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\5.0.300\\RuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\6.0.100\\RuntimeIdentifierGraph.json"
       }
     }
   }

@@ -1,13 +1,12 @@
 stages:
     - ConsumerPactTest
     - ProviderPactTest
+
 Pact-Consumer:
   stage: ConsumerPactTest
   image: mcr.microsoft.com/dotnet/core/sdk:3.1
   script:
     - cd Pact
-    - dotnet restore
-    - dotnet build
     - dotnet test --filter DisplayName~ConsumerPactTest
   cache:
     key: ${CI_COMMIT_REF_SLUG}
@@ -16,16 +15,14 @@ Pact-Consumer:
   artifacts:
     when: always
     paths:
-      - Pact/pacttest/dev-ua.json
+      - Pact/pacts/user-service.json
 
      
 Pact-Provider:
   stage: ProviderPactTest
   image: mcr.microsoft.com/dotnet/core/sdk:3.1
   script:
-    - cd Pact
-    - dotnet restore
-    - dotnet build    
+    - cd Pact    
     - dotnet test --filter DisplayName~ProviderPactTest
   cache:
     key: ${CI_COMMIT_REF_SLUG}
