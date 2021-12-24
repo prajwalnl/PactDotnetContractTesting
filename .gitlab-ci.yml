@@ -11,6 +11,8 @@ Consumer:
     - dotnet test --filter DisplayName~ConsumerPactTest
   cache:
     key: ${CI_COMMIT_REF_SLUG}
+    paths:
+      - pactcache
   #artifacts:
     #when: always
     #paths:
@@ -24,5 +26,7 @@ Provider:
     - dotnet test --filter DisplayName~ProviderPactTest
   cache:
     key: ${CI_COMMIT_REF_SLUG}
+    paths:
+      - pactcache
 
 
