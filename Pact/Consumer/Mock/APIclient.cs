@@ -1,7 +1,6 @@
 ﻿using Pact.Models;
 using Newtonsoft.Json;
 using System;
-using System.Collections.Generic;
 using System.Net;
 using System.Net.Http;
 using System.Text;
@@ -103,7 +102,6 @@ namespace Pact.Consumer.Mock
             throw new Exception(reasonPhrase);
         }
 
-
         public Put_Response PutUser()
         {
             string reasonPhrase;
@@ -137,7 +135,6 @@ namespace Pact.Consumer.Mock
             throw new Exception(reasonPhrase);
 
         }
-
 
         public Put_Response PatchUser()
         {
@@ -173,7 +170,6 @@ namespace Pact.Consumer.Mock
 
         }
 
-
         public Post_un_res Post_Unscuccess()
         {
             string reasonPhrase;
@@ -203,7 +199,6 @@ namespace Pact.Consumer.Mock
             }
             throw new Exception(reasonPhrase);
         }
-
         public Post_login_res Post_login()
         {
             string reasonPhrase;
@@ -234,7 +229,6 @@ namespace Pact.Consumer.Mock
             }
             throw new Exception(reasonPhrase);
         }
-
         public GetUserList GetUsers()
         {
             string reasonPhrase;
@@ -283,7 +277,6 @@ namespace Pact.Consumer.Mock
                   JsonConvert.DeserializeObject<GetListResource>(content)
                   : null;
             }
-
             throw new Exception(reasonPhrase);
         }
     }

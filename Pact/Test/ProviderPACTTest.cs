@@ -45,9 +45,9 @@ namespace Pact.Test
             };
 
             new PactVerifier(config).ProviderState($"{_pactServiceUri}/provider-states")
-                .ServiceProvider("UA", _providerUri)
-                .HonoursPactWith("Dev")
-                .PactUri(@"..\..\..\pacttest\dev-ua.json")
+                .ServiceProvider("Service", _providerUri)
+                .HonoursPactWith("User")
+                .PactUri(@"..\..\..\pacttest\user-service.json")
                 .Verify();
         }
 

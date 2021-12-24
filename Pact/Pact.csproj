@@ -33,7 +33,7 @@
 	
 
   <ItemGroup>
-    <Folder Include="pacttest\" />
+    <Folder Include="pacts\" />
   </ItemGroup>
 	
 </Project>

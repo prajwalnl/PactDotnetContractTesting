@@ -1,0 +1,5 @@
+.vs
+Pact/bin
+Pact/obj
+Pact/pact_logs
+Pact/pacts

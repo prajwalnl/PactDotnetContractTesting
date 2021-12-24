@@ -11,7 +11,7 @@
           "Microsoft.AspNetCore": "2.2.0",
           "Microsoft.AspNetCore.Mvc": "2.2.0",
           "Microsoft.NET.Test.Sdk": "16.7.1",
-          "PactNet.Windows": "3.0.0",
+          "PactNet.Windows": "2.6.1",
           "coverlet.collector": "1.3.0",
           "xunit": "2.4.1",
           "xunit.runner.visualstudio": "2.4.3"
@@ -1581,7 +1581,7 @@
           }
         }
       },
-      "PactNet/3.0.0": {
+      "PactNet/2.6.1": {
         "dependencies": {
           "Newtonsoft.Json": "11.0.2",
           "System.Diagnostics.Process": "4.3.0",
@@ -1596,9 +1596,9 @@
           }
         }
       },
-      "PactNet.Windows/3.0.0": {
+      "PactNet.Windows/2.6.1": {
         "dependencies": {
-          "PactNet": "3.0.0"
+          "PactNet": "2.6.1"
         }
       },
       "runtime.debian.8-x64.runtime.native.System.Security.Cryptography.OpenSsl/4.3.0": {},
@@ -3211,19 +3211,19 @@
       "path": "nuget.frameworks/5.0.0",
       "hashPath": "nuget.frameworks.5.0.0.nupkg.sha512"
     },
-    "PactNet/3.0.0": {
+    "PactNet/2.6.1": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-/bXXehph6I8YbdYgGhtNgTRqW26ONj4N118H2gfCcfMIYqA24xKlTbEOxLLEUmlEar8HfbHa2l8PkLVX9M4UkQ==",
-      "path": "pactnet/3.0.0",
-      "hashPath": "pactnet.3.0.0.nupkg.sha512"
+      "sha512": "sha512-pFTwGvcqLQD9/G1fVCcgPsdom7/DbnS96oBT7FEj9NBiUgcHmg6mGA2+KZGWY0tIGPMEnoFpOwMl7NvJpG0duw==",
+      "path": "pactnet/2.6.1",
+      "hashPath": "pactnet.2.6.1.nupkg.sha512"
     },
-    "PactNet.Windows/3.0.0": {
+    "PactNet.Windows/2.6.1": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-Ct44c/VMbTeIpML7PNg5DBI7zhkw5pIAHYJHv1KdqAbiMIme3UpZh0HJZKTo50vG5l5Acw9e5H5xpn3CBOIQzw==",
-      "path": "pactnet.windows/3.0.0",
-      "hashPath": "pactnet.windows.3.0.0.nupkg.sha512"
+      "sha512": "sha512-HfLeiVF0MF//ZtS1pKgCf55wgY7a8mOIEdyJq9Ut7ivjBhp+Stff85bnQ47Bj33RDYJn3Zzhph3mLBP3M+Hv2g==",
+      "path": "pactnet.windows/2.6.1",
+      "hashPath": "pactnet.windows.2.6.1.nupkg.sha512"
     },
     "runtime.debian.8-x64.runtime.native.System.Security.Cryptography.OpenSsl/4.3.0": {
       "type": "package",
