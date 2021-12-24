@@ -1,4 +1,4 @@
-﻿using Pact.Outputter;
+using Pact.Outputter;
 using Microsoft.AspNetCore;
 using Microsoft.AspNetCore.Hosting;
 using PactNet;
