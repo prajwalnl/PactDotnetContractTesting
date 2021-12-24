@@ -47,7 +47,7 @@ namespace Pact.Test
                 })
                 .WillRespondWith(new ProviderServiceResponse
                 {
-                    Status = 201,
+                    Status = 200,
                     Headers = new Dictionary<string, object>
                     {
                         { "Content-Type", "application/json; charset=utf-8" }

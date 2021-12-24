@@ -39,7 +39,7 @@ namespace Pact.Consumer.Mock
             request.Dispose();
             response.Dispose();
 
-            if (status == HttpStatusCode.Created)
+            if (status == HttpStatusCode.OK) //Created
             {
                 return !String.IsNullOrEmpty(content) ?
                   JsonConvert.DeserializeObject<user_response>(content)
