@@ -1,4 +1,3 @@
-
 stages:
     - ConsumerPactTest
     - ProviderPactTest
@@ -10,6 +9,15 @@ Pact-Consumer:
     - dotnet restore
     - dotnet build
     - dotnet test --filter DisplayName~ConsumerPactTest
+  cache:
+    key: ${CI_COMMIT_REF_SLUG}
+    paths:
+      - nuget
+  artifacts:
+    when: always
+    paths:
+      - Pact/pacttest/dev-ua.json
+
      
 Pact-Provider:
   stage: ProviderPactTest
@@ -19,3 +27,8 @@ Pact-Provider:
     - dotnet restore
     - dotnet build    
     - dotnet test --filter DisplayName~ProviderPactTest
+  cache:
+    key: ${CI_COMMIT_REF_SLUG}
+    paths:
+      - nuget
+
