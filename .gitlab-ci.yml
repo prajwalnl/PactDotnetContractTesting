@@ -22,7 +22,8 @@ Consumer:
 Provider:
   stage: ProviderPactTest
   script:
-    - cd Pact    
+    - cd Pact  
+    - dotnet dev-certs https  
     - dotnet test --filter DisplayName~ProviderPactTest
   cache:
     key: ${CI_COMMIT_REF_SLUG}
