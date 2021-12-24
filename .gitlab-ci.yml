@@ -10,9 +10,9 @@ Consumer:
     - cd Pact
     - dotnet test --filter DisplayName~ConsumerPactTest
   cache:
-    key: ${CI_COMMIT_REF_SLUG}
+    key: pactfile
     paths:
-      - pacts
+      - Pact/pacts
   #artifacts:
     #when: always
     #paths:
@@ -26,8 +26,8 @@ Provider:
     - dotnet dev-certs https  
     - dotnet test --filter DisplayName~ProviderPactTest
   cache:
-    key: ${CI_COMMIT_REF_SLUG}
+    key: pactfile
     paths:
-      - pacts
+      - Pact/pacts
 
 
