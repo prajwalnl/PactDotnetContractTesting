@@ -9,8 +9,6 @@ Consumer:
   script:
     - cd Pact
     - dotnet test --filter DisplayName~ConsumerPactTest
-    - cd pacts
-    - ls
   cache:
     key: pactfile
     paths:
