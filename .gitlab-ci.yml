@@ -12,7 +12,7 @@ Consumer:
   cache:
     key: ${CI_COMMIT_REF_SLUG}
     paths:
-      - pactcache
+      - pacts
   #artifacts:
     #when: always
     #paths:
@@ -27,6 +27,6 @@ Provider:
   cache:
     key: ${CI_COMMIT_REF_SLUG}
     paths:
-      - pactcache
+      - pacts
 
 
