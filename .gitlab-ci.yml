@@ -7,6 +7,8 @@ image: mcr.microsoft.com/dotnet/core/sdk:3.1
 Consumer:
   stage: ConsumerPactTest
   script:
+    - dotnet restore
+    - dotnet build
     - dotnet test --filter DisplayName~ConsumerPactTest
   cache:
     key: pactfile
@@ -15,13 +17,14 @@ Consumer:
   artifacts:
     when: always
     paths:
-      - pacts/user-service.json
+      - pacts/*
 
      
 Provider:
   stage: ProviderPactTest
   script:  
-    - dotnet dev-certs https  
+    - dotnet dev-certs https --clean
+    - dotnet dev-certs https -v  
     - dotnet test --filter DisplayName~ProviderPactTest
   cache:
     key: pactfile
