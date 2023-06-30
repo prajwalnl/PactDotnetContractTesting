@@ -1,0 +1,9 @@
+stages:
+    - test
+
+ProviderTest-SampleWebApp-ReqRes:   
+  stage: test
+  image: mcr.microsoft.com/dotnet/sdk:6.0
+  script:
+    - dotnet build
+    - dotnet test --filter "FullyQualifiedName~ProviderTest"
