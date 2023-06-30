@@ -1,34 +1,24 @@
 stages:
-    - ConsumerPactTest
-    - ProviderPactTest
+    - test
 
-image: mcr.microsoft.com/dotnet/sdk:6.0
-
-Consumer:
-  stage: ConsumerPactTest
+ConsumerContractTest-SampleWebApp-ReqRes:   
+  stage: test
+  image: mcr.microsoft.com/dotnet/sdk:6.0
   script:
-    - dotnet restore
     - dotnet build
-    - dotnet test --filter DisplayName~ConsumerPactTest
-  cache:
-    key: pactfile
-    paths:
-      - pacts
+    - dotnet test --filter "FullyQualifiedName~ContractTest"
+    - git config --global user.name "Prajwal N L"
+    - git config --global user.email "prajwal.lokeshnl@gmail.com"
+    - git clone -b main https://oauth2:$pactRepoToken@gitlab.com/contracttesting/contract_files.git
+    - cd contract_files
+    - |
+       if [ ! -d $CI_PROJECT_NAME ]
+       then
+         mkdir -p $CI_PROJECT_NAME
+       fi
+    - cp ../UnitTests/pacts/SampleWebApplication-ReqRes.json $CI_PROJECT_NAME/
+    - git add . && git commit -m "Publish pact file-commitID-${CI_COMMIT_SHORT_SHA}" || true && git push
   artifacts:
     when: always
     paths:
-      - pacts/*
-
-     
-Provider:
-  stage: ProviderPactTest
-  script:  
-    - dotnet dev-certs https --clean
-    - dotnet dev-certs https -v  
-    - dotnet test --filter DisplayName~ProviderPactTest
-  cache:
-    key: pactfile
-    paths:
-      - pacts
-
-
+      - UnitTests/pacts/SampleWebApplication-ReqRes.json
